@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SHEAR Studio - Award-winning hair salon in London. Precision cuts, colour, and treatments. Book your appointment online." />
+  <title>SHEAR Studio | Award-Winning Hair Salon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ======================================================
+       NAV
+       ====================================================== -->
+  <nav class="site-nav" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">SHEAR <span>Studio</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html"    aria-current="page">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html#book" class="nav-cta">Book Now</a>
+      <button class="hamburger" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span id="h1"></span><span id="h2"></span><span id="h3"></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="contact.html#book" class="btn-primary">Book Now</a>
+    </div>
+  </nav>
+
+
+  <!-- ======================================================
+       HERO  (eyebrow 1 of 2 for this page)
+       ====================================================== -->
+  <section class="home-hero">
+
+    <!-- Full-viewport background image -->
+    <div class="home-hero-bg">
+      <img
+        src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1800&q=90&auto=format&fit=crop"
+        alt=""
+        aria-hidden="true"
+        loading="eager"
+      />
+      <div class="home-hero-overlay"></div>
+    </div>
+
+    <!-- Centered content -->
+    <div class="home-hero-content">
+      <span class="eyebrow reveal">Award-Winning London Salon</span>
+
+      <h1>
+        Hair that <em>moves</em><br/>
+        with your story.
+      </h1>
+
+      <p id="hero-tagline" style="min-height:1.85rem;"></p>
+
+      <div class="hero-ctas reveal reveal-d3">
+        <a href="contact.html#book" class="btn-primary">Book Appointment</a>
+        <a href="services.html"     class="btn-outline">Our Services</a>
+      </div>
+
+      <div class="stats-row reveal reveal-d4">
+        <div class="stat-item">
+          <strong>12+</strong>
+          <span>Years experience</span>
+        </div>
+        <div class="stat-item">
+          <strong>4,800+</strong>
+          <span>Happy clients</span>
+        </div>
+        <div class="stat-item">
+          <strong>8</strong>
+          <span>Expert stylists</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- ======================================================
+       TRUST BAR
+       ====================================================== -->
+  <div class="trust-bar">
+    <div class="trust-bar-inner">
+      <span>Goldwell Certified</span>
+      <span class="trust-dot"></span>
+      <span>Olaplex Professional Partner</span>
+      <span class="trust-dot"></span>
+      <span>Vidal Sassoon Trained</span>
+      <span class="trust-dot"></span>
+      <span>5-Star Google Rating</span>
+      <span class="trust-dot"></span>
+      <span>Est. 2012</span>
+    </div>
+  </div>
+
+
+  <!-- ======================================================
+       SERVICES PREVIEW
+       ====================================================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>What we offer</h2>
+        <p>Four disciplines, one team. <a href="services.html">See full pricing</a></p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9B3D60" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/>
+              <path d="M8.12 8.12 18 18M6 9v9"/>
+            </svg>
+          </div>
+          <h3>Cut &amp; Style</h3>
+          <p>From precision bobs to lived-in layers, shaped to your face and your life.</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span class="price">From $55</span>
+            <a href="contact.html#book" class="book-link">Book</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal reveal-d1">
+          <div class="service-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9B3D60" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22C6.477 22 2 17.523 2 12S6.477 2 12 2s10 4.477 10 10"/><path d="M12 8v4l2.5 2.5"/>
+            </svg>
+          </div>
+          <h3>Colour</h3>
+          <p>Balayage, highlights, vivids, and full colour. We push colour exactly where you want it.</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span class="price">From $100</span>
+            <a href="contact.html#book" class="book-link">Book</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal reveal-d2">
+          <div class="service-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9B3D60" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+          <h3>Treatments</h3>
+          <p>Keratin, bond-building, and deep conditioning. Restore, strengthen, and protect.</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span class="price">From $70</span>
+            <a href="contact.html#book" class="book-link">Book</a>
+          </div>
+        </div>
+
+        <div class="service-card reveal reveal-d3">
+          <div class="service-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9B3D60" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+          </div>
+          <h3>Bridal</h3>
+          <p>Trial sessions, on-the-day styling, and bridal party packages for your perfect day.</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <span class="price">From $185</span>
+            <a href="contact.html#book" class="book-link">Book</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       ABOUT SNIPPET  (eyebrow 2 of 2)
+       ====================================================== -->
+  <section class="section-warm">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;">
+
+        <div style="position:relative;" class="reveal">
+          <img
+            src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=900&q=85&auto=format&fit=crop"
+            alt="One of our stylists working at the salon"
+            style="border-radius:var(--r-xl);width:100%;height:520px;object-fit:cover;"
+          />
+          <div style="position:absolute;bottom:-20px;right:-20px;background:var(--white);border:1.5px solid var(--border);border-radius:var(--r-lg);padding:22px 28px;box-shadow:var(--shadow-md);" class="hidden-mobile">
+            <p style="font-family:'Playfair Display',serif;font-size:2rem;color:var(--accent);line-height:1;">5 <span style="font-size:1rem;font-family:'DM Sans',sans-serif;color:var(--muted);">star</span></p>
+            <p style="font-size:0.8rem;color:var(--muted);margin-top:4px;">Average rating</p>
+          </div>
+        </div>
+
+        <div>
+          <span class="eyebrow reveal">Our Story</span>
+          <h2 class="reveal reveal-d1" style="font-family:'Playfair Display',serif;font-size:clamp(1.9rem,4vw,3rem);font-weight:400;line-height:1.12;margin-bottom:24px;">
+            Built on skill.<br/><em style="font-style:italic;color:var(--accent);">Driven by craft.</em>
+          </h2>
+          <p class="reveal reveal-d2" style="color:var(--muted);line-height:1.75;margin-bottom:18px;">
+            SHEAR Studio opened in 2012 with a single chair and an obsession with technique.
+            Over a decade later we have grown into a full creative studio, but the ethos has
+            never changed: every client leaves with hair that genuinely suits them.
+          </p>
+          <p class="reveal reveal-d2" style="color:var(--muted);line-height:1.75;margin-bottom:36px;">
+            We invest in education constantly, sending our team to international shows so the
+            newest techniques land in our chairs first.
+          </p>
+          <a href="about.html" class="btn-outline reveal reveal-d3">Meet the team</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <style>
+    @media (max-width:900px) {
+      .about-grid { grid-template-columns:1fr !important; }
+      .hidden-mobile { display:none !important; }
+    }
+  </style>
+
+
+  <!-- ======================================================
+       TESTIMONIALS
+       ====================================================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2>What clients say</h2>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote>
+            "Sophie gave me exactly what I described, which no salon has managed before.
+            The cut is perfect and three weeks on it still looks great."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">R</div>
+            <div>
+              <strong>Rachel K.</strong>
+              <span>Regular client since 2021</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal-d1">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote>
+            "Marcus transformed my hair with a balayage I had wanted for years.
+            He was honest about what would work with my base colour. Highly recommend."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">L</div>
+            <div>
+              <strong>Lily T.</strong>
+              <span>Colour client</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal-d2">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote>
+            "Aisha did my bridal hair and every bridesmaid. Calm, professional,
+            and the results were beyond what I had hoped. Will be back for everything."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">N</div>
+            <div>
+              <strong>Naomi S.</strong>
+              <span>Bridal client</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       TEAM TEASER
+       ====================================================== -->
+  <section class="section-warm">
+    <div class="container">
+      <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;justify-content:space-between;margin-bottom:48px;">
+        <div class="reveal">
+          <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.9rem,4vw,3rem);font-weight:400;line-height:1.1;">Meet our stylists</h2>
+          <p style="color:var(--muted);margin-top:10px;">Specialists, not generalists.</p>
+        </div>
+        <a href="about.html#team" class="btn-outline reveal">See full team</a>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;">
+
+        <div class="team-card reveal">
+          <div class="portrait-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?w=600&q=85&auto=format&fit=crop&crop=faces"
+              alt="Sophie Chen, Senior Stylist"
+            />
+          </div>
+          <h3>Sophie Chen</h3>
+          <p class="role">Senior Stylist</p>
+          <p>Precision cuts and lived-in colour. 9 years experience.</p>
+        </div>
+
+        <div class="team-card reveal reveal-d1">
+          <div class="portrait-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=85&auto=format&fit=crop&crop=faces"
+              alt="Marcus Reid, Colour Specialist"
+            />
+          </div>
+          <h3>Marcus Reid</h3>
+          <p class="role">Colour Specialist</p>
+          <p>Balayage and vivid colour artist. Published in Vogue.</p>
+        </div>
+
+        <div class="team-card reveal reveal-d2">
+          <div class="portrait-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=600&q=85&auto=format&fit=crop&crop=faces"
+              alt="Aisha Patel, Bridal Specialist"
+            />
+          </div>
+          <h3>Aisha Patel</h3>
+          <p class="role">Bridal Specialist</p>
+          <p>Updos, styling, and bridal coordination expert.</p>
+        </div>
+
+        <div class="team-card reveal reveal-d3">
+          <div class="portrait-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?w=600&q=85&auto=format&fit=crop&crop=faces"
+              alt="James Okafor, Treatment Expert"
+            />
+          </div>
+          <h3>James Okafor</h3>
+          <p class="role">Treatment Expert</p>
+          <p>Keratin, bond-building, and scalp health specialist.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       GALLERY TEASER
+       ====================================================== -->
+  <section class="section">
+    <div class="container">
+      <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;justify-content:space-between;margin-bottom:36px;">
+        <div class="reveal">
+          <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.9rem,4vw,3rem);font-weight:400;line-height:1.1;">Our work</h2>
+        </div>
+        <a href="gallery.html" class="btn-outline reveal">View full gallery</a>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;grid-auto-rows:220px;">
+        <div class="gallery-item reveal" style="grid-row:span 2;">
+          <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=700&q=85&auto=format&fit=crop" alt="Flowing highlighted hair" />
+        </div>
+        <div class="gallery-item reveal reveal-d1">
+          <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=500&q=85&auto=format&fit=crop" alt="Precision haircut" />
+        </div>
+        <div class="gallery-item reveal reveal-d2">
+          <img src="https://images.unsplash.com/photo-1559599101-f09722fb4948?w=500&q=85&auto=format&fit=crop" alt="Hair colouring" />
+        </div>
+        <div class="gallery-item reveal reveal-d1">
+          <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=500&q=85&auto=format&fit=crop" alt="Styled hair" />
+        </div>
+        <div class="gallery-item reveal reveal-d2">
+          <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=500&q=85&auto=format&fit=crop" alt="Balayage result" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================================================
+       BOOKING CTA
+       ====================================================== -->
+  <div class="cta-band">
+    <h2 class="reveal">Ready for hair you <em>love?</em></h2>
+    <p class="reveal reveal-d1">Book online in under two minutes, or call us to chat through what you have in mind.</p>
+    <div class="cta-buttons reveal reveal-d2">
+      <a href="contact.html#book" class="btn-primary">Book an Appointment</a>
+      <a href="tel:+441234567890"  class="btn-outline">01234 567 890</a>
+    </div>
+  </div>
+
+
+  <!-- ======================================================
+       FOOTER
+       ====================================================== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">SHEAR <span>Studio</span></a>
+          <p>Award-winning hair salon in the heart of London. Open Tuesday to Sunday.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Cut &amp; Style</a></li>
+            <li><a href="services.html">Colour</a></li>
+            <li><a href="services.html">Treatments</a></li>
+            <li><a href="services.html">Bridal</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+441234567890">01234 567 890</a></li>
+            <li><a href="mailto:hello@shearstudio.co.uk">hello@shearstudio.co.uk</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 SHEAR Studio. All rights reserved.</p>
+        <p>42 High Street, London EC1A 1BB</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <script>
+    // Nav scroll shadow (state transition)
+    const nav = document.getElementById('navbar');
+    window.addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 50), { passive: true });
+
+    // Mobile menu
+    const toggle = document.getElementById('menu-toggle');
+    const mMenu  = document.getElementById('mobile-menu');
+    const h1 = document.getElementById('h1');
+    const h2 = document.getElementById('h2');
+    const h3 = document.getElementById('h3');
+    let open = false;
+
+    toggle.addEventListener('click', () => {
+      open = !open;
+      toggle.setAttribute('aria-expanded', open);
+      mMenu.classList.toggle('open', open);
+      h1.style.transform = open ? 'translateY(6.5px) rotate(45deg)' : '';
+      h2.style.opacity   = open ? '0' : '';
+      h3.style.transform = open ? 'translateY(-6.5px) rotate(-45deg)' : '';
+      h3.style.width     = open ? '22px' : '';
+    });
+    mMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      open = false; toggle.setAttribute('aria-expanded', false); mMenu.classList.remove('open');
+      h1.style.transform = h2.style.opacity = h3.style.transform = h3.style.width = '';
+    }));
+
+    // Scroll reveal
+    const io = new IntersectionObserver(
+      entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } }),
+      { threshold: 0.08, rootMargin: '0px 0px -36px 0px' }
+    );
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  </script>
+
+  <script src="animations.js"></script>
+
+  <script>
+    // ── VAPOUR TEXT on h1 ────────────────────────────────────
+    // Splits each character into a span that dissolves in from blur.
+    (function () {
+      var h1 = document.querySelector('.home-hero-content h1');
+      if (!h1) return;
+      var idx = 0;
+
+      function processNode(node) {
+        if (node.nodeType === 3) {
+          return Array.from(node.textContent).map(function (ch) {
+            if (ch === '\n' || ch === '\r') return '';
+            if (ch === ' ') return ' ';
+            var s = '<span class="vc" style="animation-delay:' + (idx * 38) + 'ms">' + ch + '</span>';
+            idx++;
+            return s;
+          }).join('');
+        }
+        if (node.nodeType === 1) {
+          var tag = node.tagName.toLowerCase();
+          if (tag === 'br') return '<br/>';
+          var cls = node.getAttribute('class') || '';
+          var inner = Array.from(node.childNodes).map(processNode).join('');
+          return '<' + tag + (cls ? ' class="' + cls + '"' : '') + '>' + inner + '</' + tag + '>';
+        }
+        return '';
+      }
+
+      h1.innerHTML = Array.from(h1.childNodes).map(processNode).join('');
+    }());
+
+    // ── TYPEWRITER on hero tagline ───────────────────────────
+    // Cycles through three phrases, types and erases each one.
+    (function () {
+      var el = document.getElementById('hero-tagline');
+      if (!el) return;
+      var phrases = [
+        'Precision cuts. Lived-in colour.',
+        'Where style meets craft.',
+        'Your hair, your story.'
+      ];
+      var pIdx = 0, cIdx = 0, deleting = false;
+      el.textContent = '';
+
+      function tick() {
+        var phrase = phrases[pIdx];
+        if (!deleting) {
+          el.textContent = phrase.slice(0, ++cIdx);
+          if (cIdx === phrase.length) { deleting = true; setTimeout(tick, 2200); }
+          else setTimeout(tick, 46);
+        } else {
+          el.textContent = phrase.slice(0, --cIdx);
+          if (cIdx === 0) {
+            deleting = false;
+            pIdx = (pIdx + 1) % phrases.length;
+            setTimeout(tick, 360);
+          } else setTimeout(tick, 26);
+        }
+      }
+
+      setTimeout(tick, 950); // start after vapour text finishes
+    }());
+  </script>
+
+</body>
+</html>
